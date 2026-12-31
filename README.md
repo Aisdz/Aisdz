@@ -1,81 +1,52 @@
-# Hi, I'm Aisultan 👋
+# Aisultan Zhakupbayev
 
-**Data science & Machine learning | Almaty, Kazakhstan**
+**Data Science & Machine Learning** · Almaty, Kazakhstan
 
-I'm a 4th year Statistics and Data Science student at SDU University, focused on building end-to-end ML and DL pipelines - from data collection to deployed applications. I enjoy working with real local data and solving practical problems.
+I study Statistics and Data Science at SDU University and expect to graduate in May 2027. I’m looking for a **data science or machine learning internship**. My latest projects help people find recycling points in Almaty and search textbooks by question.
 
----
+[**Download my CV**](https://github.com/Aisdz/Aisdz/blob/main/cv_aisultan.pdf?raw=1) · [Email](mailto:aisultanzhakupbaev@gmail.com) · [Telegram](https://t.me/aisdz)
 
-## My CV
-[Download my CV](https://github.com/Aisdz/Aisdz/blob/main/cv_aisultan.pdf?raw=1)
+## Try my projects
 
+### [TrashScan](https://yokosowatashino-trashscan.hf.space/) · Where can I recycle this in Almaty?
 
-## 🛠️ Tech Stack
+Upload a photo of a household item or use the camera. TrashScan identifies the material, explains how to prepare it and lets you filter **246 drop-off points** by what they accept. The interface works in English and Russian.
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+I worked on a team of three. I trained the classifier, built and tested the Flask app and Telegram bot, and deployed the site on Hugging Face Spaces. Both interfaces save user feedback in Supabase.
 
+I fine-tuned ConvNeXt-Tiny for seven categories. It classified **41 of 50 independent test photos** correctly. When the two leading scores are close, the app asks the user to check the result.
 
-**ML / DL**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF0000?style=flat)
-![Random Forest](https://img.shields.io/badge/Random%20Forest-228B22?style=flat)
-![CNN](https://img.shields.io/badge/CNN-Transfer%20Learning-blueviolet?style=flat)
-![NLP](https://img.shields.io/badge/NLP-Text%20Mining-informational?style=flat)
+[Open TrashScan](https://yokosowatashino-trashscan.hf.space/) · [Website code](https://github.com/Aisdz/trashscan-web)
 
-**Data & Viz**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
+### [DocLens](https://aisdz.github.io/DocLens/) · Which page answers my question?
 
-**Backend & DB**
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat&logo=oracle&logoColor=white)
+Try **Python tuples** in the search demo. It returns three passages with their book titles and PDF page numbers. I indexed **16,621 passages** across 4,281 pages from three textbooks.
 
----
+I trained two neural rerankers on SQuAD and evaluated six retrieval methods on 126 textbook questions. Hybrid search put the reference page first most often. A neural reranker did better when readers could check three results.
 
-## 🚀 Featured Projects
+| What matters to the reader? | Best result on this benchmark | BM25 |
+| --- | --- | --- |
+| The reference page appears first | Hybrid search · **54/126** | 47/126 |
+| The reference page appears in the top three | Neural reranker trained with random negatives · **80/126** | 72/126 |
 
-### 🚗 [Toyota Price Predictor — Kolesa.kz](https://github.com/Aisdz/kolesa-toyota-price-prediction)
-End-to-end pipeline: scraping 13,000+ Toyota listings from Kolesa.kz → EDA → XGBoost price prediction (R² 0.95) → Streamlit web app.
-`Python` `BeautifulSoup` `XGBoost` `Streamlit`
+BM25 and TF-IDF run live in the browser. **Compare models** lets you explore the saved results for all six methods.
 
-### ♻️ [Smart Waste Detection System](https://github.com/Aisdz/garbage-classifier-2)
-Image classification system for 10 waste categories using Transfer Learning (EfficientNetB0). Achieved 92.7% accuracy, outperforming classical ML baselines by +30%.
-`Python` `TensorFlow` `EfficientNetB0` `Flask`
+[Search the books](https://aisdz.github.io/DocLens/) · [Code](https://github.com/Aisdz/DocLens) · [Research notebook](https://github.com/Aisdz/DocLens/blob/main/DocLens.ipynb) · [All 756 rankings](https://github.com/Aisdz/DocLens/blob/main/results/rankings.csv)
 
----
+## More projects
 
-## 🔨 Currently Working On
+| Project | What I built or measured |
+| --- | --- |
+| [Krisha.kz apartment prices](https://github.com/Aisdz/krisha-kz-project) | Built a Telegram bot to compare asking prices with estimates. On 1,400 held-out listings, XGBoost reduced mean absolute error by **20.2%** versus a random forest, from KZT 8.66M to KZT 6.91M. |
+| [Kolesa.kz Toyota prices](https://github.com/Aisdz/kolesa-toyota-price-prediction) | Compared three models on 13,292 cleaned listings and built a Streamlit app. XGBoost reached **R² = 0.950** and a mean absolute error of KZT 1.34M on the 20% validation split. |
+| [Coffee sales and forecasting](https://github.com/Aisdz/coffee-dashboard) | Analyzed 3,636 purchases across eight drinks. Sales peaked between **10 and 11 a.m.** I compared 30-day revenue forecasts from SARIMA and Prophet. |
+| [Movie recommender](https://github.com/Aisdz/Movie-Recommender) | Combined plots, cast, directors and genres with TF-IDF and cosine similarity to suggest ten related films in Streamlit. |
+| [Earlier waste classifier](https://github.com/Aisdz/garbage-classifier-2) | Compared [a custom CNN](https://github.com/Aisdz/garbage-classifier-1) and EfficientNetB0 on a separate ten-class image dataset. This experiment preceded TrashScan. |
 
-### 🤖 TrashScan: waste classifier as a Telegram bot & web app
-The next iteration of my waste classification project, now moving from notebook to deployment. A Telegram bot and a Flask web app share one inference module: you send a photo, get the category, and confirm or correct the answer. Confirmed photos are saved as labeled real-world data for the next model version.
-`Python` `TensorFlow` `scikit-learn` `Flask` `Telegram Bot`
+## Tools I use
 
-<img width="1209" height="1047" alt="Screenshot 2026-10-23 at 12 47 03" src="https://github.com/user-attachments/assets/1b63d7fb-27b6-45f2-a726-6598e2806d55" />
+- **Data and statistics** · Python, SQL, R, pandas, NumPy, Matplotlib, Seaborn
+- **Machine learning** · PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, Sentence Transformers
+- **Applications and databases** · Flask, Streamlit, PostgreSQL, Supabase, Oracle APEX, PL/SQL, Git
 
----
-
-## 🎓 Education
-
-**SDU University** — 4th year B.Sc. Statistics and Data Science
-Almaty, Kazakhstan · Expected May 2027
-
----
-
-## 📬 Get in Touch
-
-I'm open to internships, junior roles, and collaboration on interesting projects.
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:aisultanzhakupbaev@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Aisdz)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/aisdz)
+I speak Kazakh, Russian and English. Feel free to reach out at [aisultanzhakupbaev@gmail.com](mailto:aisultanzhakupbaev@gmail.com).
